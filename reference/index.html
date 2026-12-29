@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第七码头的夜车</title><link rel="stylesheet" href="style.css">
+<header><strong>◈ &nbsp; 海岛铁路局</strong><nav><button id="save">存档 A</button><button id="load">读档 A</button><button id="reset">重新开始</button></nav></header>
+<main>
+<section class="pan"><canvas aria-hidden="true"></canvas><div><span>海 岸 线 &nbsp; / &nbsp; 末 班 车</span><h1>第七码头的夜车</h1><small>港岛南站 &nbsp; ━━━ &nbsp; 北岬</small></div></section>
+<div class="spread">
+<article aria-live="polite"><div class="place" id="place"></div><h2 id="title"></h2><p id="body"></p><blockquote id="quote"></blockquote><div id="choices"></div></article>
+<aside><div class="label">随身物品 <span id="count"></span></div><div id="bag"></div>
+<img id="pass" alt="第七码头至北岬的单程票" src="../input/ticket.svg">
+<div id="wire" hidden><p id="message"></p></div>
+<div class="label">值班日志 <span id="steps"></span></div><ol id="log"></ol>
+</aside></div>
+<footer><output id="status" role="status"></output><span>单页存档 · 关闭或刷新页面后清空</span></footer></main>
+<script src="data.js"></script><script src="engine.js"></script><script src="coast.js"></script><script src="app.js"></script></html>
